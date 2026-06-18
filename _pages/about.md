@@ -28,7 +28,7 @@ Currently, I'm a Research Intern at NVIDIA AI Technology Center (NVAITC).
 Publications
 ======
 
-HairLRM: Strand-based Hair Modeling via Large Reconstruction Models.<br>
+[HairLRM: Strand-based Hair Modeling via Large Reconstruction Models.](https://arxiv.org/pdf/2606.15238v1)<br>
 Yuefan Shen, Yican Dong, **Xiufeng Huang**, Zhongtian Zheng, Youyi Zheng, Kui Wu.<br>
 ACM SIGGRAPH 2026.
 
