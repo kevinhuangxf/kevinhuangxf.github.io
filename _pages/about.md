@@ -28,6 +28,14 @@ Currently, I'm a Research Intern at NVIDIA AI Technology Center (NVAITC).
 Publications
 ======
 
+[Structured Tokens for 3DGS-Image-Text Alignment.](/files/structured-tokens-aaai-2027.pdf)<br>
+Yangyi Zhao, **Xiufeng Huang**, Renjie Wan.<br>
+AAAI Conference on Artificial Intelligence (AAAI), 2027.
+
+[From Noise to Events: Conditional Diffusion for Event Data Augmentation.](https://doi.org/10.1007/978-3-032-37035-8_1)<br>
+Ruofei Wang, Ziyuan Luo, Peiqi Duan, **Xiufeng Huang**, Boxin Shi, Renjie Wan.<br>
+European Conference on Computer Vision (ECCV), 2026.
+
 [HairLRM: Strand-based Hair Modeling via Large Reconstruction Models.](https://arxiv.org/pdf/2606.15238v1)<br>
 Yuefan Shen, Yican Dong, **Xiufeng Huang**, Zhongtian Zheng, Youyi Zheng, Kui Wu.<br>
 ACM SIGGRAPH 2026.
