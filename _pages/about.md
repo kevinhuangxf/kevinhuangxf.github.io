@@ -28,6 +28,10 @@ Currently, I'm a Research Intern at NVIDIA AI Technology Center (NVAITC).
 Publications
 ======
 
+[Trajectory-Anchored Compact Gaussians for Feed-Forward 4D Reconstruction.](https://openreview.net/forum?id=zBFMZvKIaZ)<br>
+**Xiufeng Huang**, Tianye Li, Amrita Mazumdar, Shengze Wang, Haithem Turki, Michael Stengel, Shengyu Huang, Simon See, Ka Chun Cheung, Renjie Wan, Shalini De Mello.<br>
+International Conference on Learning Representations (ICLR), 2027.
+
 [Structured Tokens for 3DGS-Image-Text Alignment.](/files/structured-tokens-aaai-2027.pdf)<br>
 Yangyi Zhao, **Xiufeng Huang**, Renjie Wan.<br>
 AAAI Conference on Artificial Intelligence (AAAI), 2027.
